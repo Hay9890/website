@@ -1,0 +1,32 @@
+.Dashboard-box{
+    border: 1px solid rgb(142, 136, 136);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 40px;
+    padding:0px 10px
+}
+.image-box{
+    max-width: 50px;
+}
+.Nav-bar{
+    display: flex;
+    gap:25px;
+    list-style: none;
+   
+}
+.search-box{
+    width: 300px;
+    border-radius: 10px;
+    padding:5px;
+    margin-right:-150px;
+}
+button{
+    border-radius: 10px;
+    padding:5px;
+}
+li:hover{
+    background-color: aquamarine;
+    border-radius: 40px;
+    padding: 3px;
+}

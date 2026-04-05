@@ -1,0 +1,24 @@
+.form-Login{
+    border:1px solid black;
+    max-width:300px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(180, 117, 117);
+    padding:20px;
+    margin:auto;
+    margin-top: 100px;
+    background-color: rgb(199, 216, 216);
+}
+.form{
+    font-family: 'Times New Roman', Times, serif;
+    width: 250px;
+    padding: 3px;
+    margin: 5px;
+    border-radius: 5px;
+}
+.form:hover{
+    background-color: rgb(120, 174, 174);
+}
+.form:active{
+    background-color: rgb(190, 207, 207);
+}
